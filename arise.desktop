@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Shadow
+GenericName=AI Assistant
+Comment=Arise. I am listening.
+Exec=/home/tom/Projects/arise/.venv/bin/arise
+Icon=/home/tom/Projects/arise/public/shadow-crest.png
+Terminal=false
+Categories=Utility;Development;
+StartupWMClass=arise
+Keywords=AI;Assistant;Chat;Shadow;Arise;
